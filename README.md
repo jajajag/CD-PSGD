@@ -1,7 +1,7 @@
 # CD-PSGD
 Trivial implementation of ECD-PSGD (Extrapolation Compression Decentralized
 Parallel Stochastic Gradient Descent) and DCD-PSGD (Difference Compression
-Decentralized Parallel Stochastic Gradient Descent) for **my own** testing
+Decentralized Parallel Stochastic Gradient Descent) for **our own** testing
 purpose. We aim at testing the properties of datasets by different parallel
 algorithms.
 
@@ -83,3 +83,13 @@ communicate
 with other nodes in a ring by OpenMPI. Each node will compute the y\_value
 for left and right node. The class should output 0/1 labels by probability
 and compute log\_loss for the training set in each iteration.
+
+## Citation
+
+```bibtex
+@article{cheng2021dataset,
+  title     = {Why Dataset Properties Bound the Scalability of Parallel Machine Learning Training Algorithms},
+  author    = {Cheng, Daning and Li, Shigang and Zhang, Hanping and Xia, Fen and Zhang, Yunquan},
+  journal   = {IEEE Transactions on Parallel and Distributed Systems (TPDS)},
+  year      = {2021}
+}
