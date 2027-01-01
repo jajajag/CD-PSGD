@@ -1,11 +1,12 @@
-# CD-PSGD
+# Why Dataset Properties Bound the Scalability of Parallel Machine Learning Training Algorithms
+
 Trivial implementation of ECD-PSGD (Extrapolation Compression Decentralized
 Parallel Stochastic Gradient Descent) and DCD-PSGD (Difference Compression
 Decentralized Parallel Stochastic Gradient Descent) for **our own** testing
 purpose. We aim at testing the properties of datasets by different parallel
 algorithms.
 
-# Usage
+## Usage
 
 To compile the executable file, simply run (This requires the user to
 install both OpenMPI and Eigen). This will call ECD\_PSGD. If you want to
@@ -36,7 +37,7 @@ of -1. The #iteration is the number of iterations T in SGD. Simply make
 the number of arguments greater or equal to 4. The program will output the
 log\_loss of the training set on node 0 by each iteration.
 
-# Alogrithm
+## Alogrithm
 The main algorithm for ECD-PSGD is in Hanlin Tang's paper
 [Decentralization Meets Quantization](https://arxiv.org/abs/1803.06443v2).
 The decentralized SGD is for quantization purpose. Here, I implement the 
@@ -66,7 +67,7 @@ The main algorithm for DCD\_PSGD is similar:
 * Update local model by compressed z: x = x + C(z).
 * Update connected neighbors: x\_i = x\_i + C(z).
 
-# Structure
+## Structure
 
 In this implementation, we have two classes DataManager in data\_manager.hpp
 and ECD\_PSGD in ecd\_psgd.hpp and DCD\_PSGD in dcd\_psgd.hpp. They should
